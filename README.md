@@ -41,7 +41,7 @@ Mostly curious about everything, always working on something, and probably looki
 <sub>A collection of records, stories, and knowledge of the Valthera Legion.</sub></p>
 
 <p><a href="https://database.valthera.web.id/"><img src="assets/badge-database.svg" height="28" alt="DATABASE"></a><br>
-<sub>A dedicated database for Valthera's members and their records.</sub></p>
+<sub>A dedicated database for Valtherians and their records.</sub></p>
 
 <p><a href="https://atrium.valthera.web.id/"><img src="assets/badge-atrium.svg" height="28" alt="ATRIUM"></a><br>
 <sub>A welcoming space for new Aspirants of the Valthera Legion.</sub></p>
@@ -61,9 +61,9 @@ Mostly curious about everything, always working on something, and probably looki
 
 > Trying to make sense of numbers, lines of code, and whatever is happening in my head. Results may vary depending on caffeine levels.
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=28&duration=1500&repeat=false&color=B8895A&center=true&vCenter=true&width=500&height=50&lines=Work..." alt="Work..."></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=28&duration=1500&repeat=false&color=B8895A&center=true&vCenter=true&width=500&height=50&lines=Work. .  ." alt="Work. .  ."></p>
 
 <p align="center">
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=lustlessliv&bg_color=1c1917&color=e8d8bd&line=b8895a&point=e8d8bd&area=true&area_color=8c5648&hide_border=true" alt="Contribution Graph" width="100%">
 </p>
-<p align="center"><a href="https://www.tatianakamshilina.art/"><img src="https://img.shields.io/badge/ILLUSTRATION_BY_TATIANA-8c5648?style=for-the-badge&labelColor=1c1917" alt="Illustration by Tatiana"></a></p>
+<p align="center"><a href="https://www.tatianakamshilina.art/"><img src="https://img.shields.io/badge/ARTWORK_BY_TATIANA-8c5648?style=for-the-badge&labelColor=1c1917" alt="Artwork by Tatiana"></a></p>
