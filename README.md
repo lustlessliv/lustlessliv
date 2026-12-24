@@ -50,4 +50,4 @@ Ini bio anjay
 <p align="center">
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=lustlessliv&bg_color=1c1917&color=e8d8bd&line=b8895a&point=e8d8bd&area=true&area_color=8c5648&hide_border=true" alt="Contribution Graph" width="100%">
 </p>
-<p align="center"><a href="https://www.tatianakamshilina.art/"><img src="https://img.shields.io/badge/ILLUSTRATION_TATIANA-8c5648?style=for-the-badge&labelColor=1c1917" alt="Illustration by Tatiana"></a></p>
+<p align="center"><a href="https://www.tatianakamshilina.art/"><img src="https://img.shields.io/badge/ILLUSTRATION__BY_TATIANA-8c5648?style=for-the-badge&labelColor=1c1917" alt="Illustration by Tatiana"></a></p>
