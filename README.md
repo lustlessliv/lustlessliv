@@ -46,6 +46,7 @@ Mostly curious about everything, always working on something, and probably looki
 </p>
 
 > Powered by caffeine, driven by curiosity, distracted by everything.
+
 > Trying to make sense of numbers, lines of code, and whatever is happening in my head. Results may vary depending on caffeine levels.
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=28&duration=1500&repeat=false&color=B8895A&center=true&vCenter=true&width=500&height=50&lines=Work..." alt="Work..."></p>
