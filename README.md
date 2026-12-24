@@ -26,13 +26,17 @@ Mostly curious about everything, always working on something, and probably looki
 <img src="assets/project.webp" align="right" width="200" alt="">
 
 
-<a href="https://valthera.web.id/"><img src="assets/badge-arx.svg" height="28" align="center" alt="ARX DIVINA"></a> Website utama PTI Regiment, Valthera Legion of Aldervane.
+<p><a href="https://valthera.web.id/"><img src="assets/badge-arx.svg" height="28" alt="ARX DIVINA"></a><br>
+<sub>The central website and digital home of Valthera Legion of Aldervane.</sub></p>
 
-<a href="https://archives.valthera.web.id/"><img src="assets/badge-archives.svg" height="28" align="center" alt="ARCHIVES"></a> Arsip besar Valthera Legion.
+<p><a href="https://archives.valthera.web.id/"><img src="assets/badge-archives.svg" height="28" alt="ARCHIVES"></a><br>
+<sub>A collection of records, stories, and knowledge of the Valthera Legion.</sub></p>
 
-<a href="https://database.valthera.web.id/"><img src="assets/badge-database.svg" height="28" align="center" alt="DATABASE"></a> Database Valthera Legion.
+<p><a href="https://database.valthera.web.id/"><img src="assets/badge-database.svg" height="28" alt="DATABASE"></a><br>
+<sub>A dedicated database for Valthera's members and their records.</sub></p>
 
-<a href="https://atrium.valthera.web.id/"><img src="assets/badge-atrium.svg" height="28" align="center" alt="ATRIUM"></a> Website khusus Aspirant Valthera Legion.
+<p><a href="https://atrium.valthera.web.id/"><img src="assets/badge-atrium.svg" height="28" alt="ATRIUM"></a><br>
+<sub>A welcoming space for new Aspirants of the Valthera Legion.</sub></p>
 
 
 <br clear="both">
