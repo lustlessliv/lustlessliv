@@ -16,7 +16,7 @@
 
 I'm a Statistics undergraduate with a growing interest in data, technology, and creative development.
 
-I enjoy exploring new things, experimenting with ideas, and turning little curiosities into something meaningful. Whether it's working with data, writing code, or building creative projects, there's always something new I'd love to learn.
+Mostly curious about everything, always working on something, and probably looking for my next cup of coffee. ☕
 
 <br clear="both">
 
@@ -45,7 +45,8 @@ I enjoy exploring new things, experimenting with ideas, and turning little curio
   <a href="https://discord.com/users/971994729833197589"><img src="https://img.shields.io/badge/DISCORD-7A3B45?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 </p>
 
-> Sabar kocag masih gua pikirin.
+> Powered by caffeine, driven by curiosity, distracted by everything.
+> Trying to make sense of numbers, lines of code, and whatever is happening in my head. Results may vary depending on caffeine levels.
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=28&duration=1500&repeat=false&color=B8895A&center=true&vCenter=true&width=500&height=50&lines=Work..." alt="Work..."></p>
 
