@@ -5,6 +5,7 @@
 <p align="center">
   <img src="https://img.shields.io/github/stars/lustlessliv?style=for-the-badge&logo=github&label=STARS&labelColor=1C1917&color=8C5648" alt="Stars">
   <img src="https://img.shields.io/github/followers/lustlessliv?style=for-the-badge&logo=github&label=FOLLOWERS&labelColor=1C1917&color=B8895A" alt="Followers">
+    <img src="https://komarev.com/ghpvc/?username=USERNAME&style=for-the-badge&color=8c5648&label=VISITORS" alt="Visitors">
 </p>
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=28&duration=1500&repeat=false&color=B8895A&center=true&vCenter=true&width=500&height=50&lines=About+Me" alt="About Me"></p>
@@ -17,7 +18,7 @@ Ini bio anjay
 
 <br clear="both">
 
----
+<p align="center"><img src="assets/pembatas.svg" width="100%" alt=""></p>
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=28&duration=1500&repeat=false&color=B8895A&center=true&vCenter=true&width=500&height=50&lines=My+Projects" alt="My Projects"></p>
 
 <img src="assets/project.webp" align="right" width="200" alt="">
@@ -49,3 +50,4 @@ Ini bio anjay
 <p align="center">
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=lustlessliv&bg_color=1c1917&color=e8d8bd&line=b8895a&point=e8d8bd&area=true&area_color=8c5648&hide_border=true" alt="Contribution Graph" width="100%">
 </p>
+<p align="center"><sub>Illustration by<a href="https://www.tatianakamshilina.art/">Tatiana</a></sub></p>
