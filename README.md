@@ -10,7 +10,11 @@
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=28&duration=1500&repeat=false&color=B8895A&center=true&vCenter=true&width=500&height=50&lines=About+Me" alt="About Me"></p>
 
-<img src="assets/about.gif" align="left" width="240" alt="">
+<picture>
+<source media="(max-width: 600px)" srcset="assets/about-hp.gif 2x">
+<source media="(min-width: 601px)" srcset="assets/about-desktop.gif 2x">
+<img src="assets/about-desktop.gif" align="left" alt="">
+</picture>
 
 ### Hi! I’m One ✦
 
@@ -23,7 +27,11 @@ Mostly curious about everything, always working on something, and probably looki
 <p align="center"><img src="assets/pembatas.svg" width="100%" alt=""></p>
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=28&duration=1500&repeat=false&color=B8895A&center=true&vCenter=true&width=500&height=50&lines=My+Projects" alt="My Projects"></p>
 
-<img src="assets/project.webp" align="right" width="200" alt="">
+<picture>
+<source media="(max-width: 600px)" srcset="assets/project-hp.webp 2x">
+<source media="(min-width: 601px)" srcset="assets/project-desktop.webp 2x">
+<img src="assets/project-desktop.webp" align="right" alt="">
+</picture>
 
 
 <p><a href="https://valthera.web.id/"><img src="assets/badge-arx.svg" height="28" alt="ARX DIVINA"></a><br>
