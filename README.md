@@ -12,9 +12,11 @@
 
 <img src="assets/about.gif" align="left" width="240" alt="">
 
-### Halo! Aku One 👋
+### Hi! I’m One ✦
 
-Ini bio anjay
+I'm a Statistics undergraduate with a growing interest in data, technology, and creative development.
+
+I enjoy exploring new things, experimenting with ideas, and turning little curiosities into something meaningful. Whether it's working with data, writing code, or building creative projects, there's always something new I'd love to learn.
 
 <br clear="both">
 
