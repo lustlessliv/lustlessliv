@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/github/followers/lustlessliv?style=for-the-badge&logo=github&label=FOLLOWERS&labelColor=1C1917&color=B8895A" alt="Followers">
 </p>
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=28&duration=1500&repeat=false&color=B8895A&center=true&vCenter=true&width=500&height=50&lines=Tentang+Aku" alt="Tentang Aku"></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=28&duration=1500&repeat=false&color=B8895A&center=true&vCenter=true&width=500&height=50&lines=Tentang+Aku" alt="About Me"></p>
 
 <img src="assets/about.gif" align="left" width="240" alt="">
 
@@ -18,7 +18,7 @@ Ini bio anjay
 <br clear="both">
 
 ---
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=28&duration=1500&repeat=false&color=B8895A&center=true&vCenter=true&width=500&height=50&lines=Proyek+Unggulan" alt="Proyek Unggulan"></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=28&duration=1500&repeat=false&color=B8895A&center=true&vCenter=true&width=500&height=50&lines=Proyek+Unggulan" alt="My Projects"></p>
 
 <img src="assets/project.webp" align="right" width="200" alt="">
 
@@ -34,7 +34,7 @@ Ini bio anjay
 
 <br clear="both">
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=28&duration=1500&repeat=false&color=B8895A&center=true&vCenter=true&width=500&height=50&lines=Hubungi+Aku" alt="Hubungi Aku"></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=28&duration=1500&repeat=false&color=B8895A&center=true&vCenter=true&width=500&height=50&lines=Hubungi+Aku" alt="Connect"></p>
 
 <p align="center">
   <a href="https://github.com/lustlessliv"><img src="https://img.shields.io/badge/GITHUB-1C1917?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
@@ -44,7 +44,7 @@ Ini bio anjay
 
 > Sabar kocag masih gua pikirin.
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=28&duration=1500&repeat=false&color=B8895A&center=true&vCenter=true&width=500&height=50&lines=Kontribusi" alt="Kontribusi"></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=28&duration=1500&repeat=false&color=B8895A&center=true&vCenter=true&width=500&height=50&lines=Kontribusi" alt="Work..."></p>
 
 <p align="center">
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=lustlessliv&bg_color=1c1917&color=e8d8bd&line=b8895a&point=e8d8bd&area=true&area_color=8c5648&hide_border=true" alt="Grafik kontribusi" width="100%">
