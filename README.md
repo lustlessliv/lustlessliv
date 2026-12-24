@@ -5,7 +5,7 @@
 <p align="center">
   <img src="https://img.shields.io/github/stars/lustlessliv?style=for-the-badge&logo=github&label=STARS&labelColor=1C1917&color=8C5648" alt="Stars">
   <img src="https://img.shields.io/github/followers/lustlessliv?style=for-the-badge&logo=github&label=FOLLOWERS&labelColor=1C1917&color=B8895A" alt="Followers">
-    <img src="https://komarev.com/ghpvc/?username=USERNAME&style=for-the-badge&color=8c5648&label=VISITORS" alt="Visitors">
+    <img src="https://komarev.com/ghpvc/?username=lustlessliv&style=for-the-badge&color=8c5648&label=VISITORS" alt="Visitors">
 </p>
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=28&duration=1500&repeat=false&color=B8895A&center=true&vCenter=true&width=500&height=50&lines=About+Me" alt="About Me"></p>
